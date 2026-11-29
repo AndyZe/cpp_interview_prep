@@ -5,12 +5,9 @@
 size_t sum_all_even_numbers(size_t n)
 {
   size_t sum = 0;
-  for (size_t i = 0; i < n; ++i)
+  for (size_t i = 2; i <= n; i += 2)
   {
-    if (!(i % 2))
-    {
-      sum += i;
-    }
+    sum += i;
   }
   return sum;
 }
